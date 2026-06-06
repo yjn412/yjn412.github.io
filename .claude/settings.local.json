@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(find /tmp -name \"*.pdf\")",
+      "Read(//c/Users/Administrator/Desktop/**)",
+      "Bash(where pdftotext *)",
+      "Bash(pdftotext \"c:/Users/Administrator/Desktop/beta/杨骏楠简历-半导体 \\(1\\).pdf\" -)",
+      "Bash(pdftotext -layout -nopgbrk \"c:/Users/Administrator/Desktop/beta/杨骏楠简历-半导体 \\(1\\).pdf\" -)",
+      "Bash(python3 -c \"import fitz; print\\('PyMuPDF available'\\)\")",
+      "Bash(python3 -c \"from pdf2image import convert_from_path; print\\('pdf2image available'\\)\")",
+      "Bash(python3 -c \"from PIL import Image; print\\('Pillow available'\\)\")",
+      "Bash(pip3 list *)",
+      "Bash(pdftotext -raw \"c:/Users/Administrator/Desktop/beta/杨骏楠简历-半导体 \\(1\\).pdf\" /tmp/resume.txt)",
+      "Read(//tmp/**)",
+      "Bash(ls /mingw64/bin/pdfto* 2>/dev/null)",
+      "Read(//mingw64/**)",
+      "Bash(npx pdf-parse@latest \"c:/Users/Administrator/Desktop/beta/杨骏楠简历-半导体 \\(1\\).pdf\")",
+      "Bash(node -e ' *)",
+      "Bash(node -e \"try { console.log\\(require.resolve\\('pdfjs-dist'\\)\\); } catch\\(e\\) { const p = require\\('path'\\); console.log\\(require\\('fs'\\).readdirSync\\(p.join\\('node_modules/pdfjs-dist'\\)\\)\\); }\")",
+      "Bash(node --input-type=module -e ' *)",
+      "Bash(pacman -S --noconfirm poppler)",
+      "Bash(rm -f src/App.css src/assets/hero.png)",
+      "Bash(ls src/assets/)",
+      "Bash(npm run *)",
+      "Bash(netstat -ano)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5174)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(npx vercel *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git config *)"
+    ]
+  }
+}
