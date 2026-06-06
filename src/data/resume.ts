@@ -26,7 +26,7 @@ export const personalInfo = {
   email: "yangjn2002@yeah.net",
   phone: "17716876229",
   location: "中国",
-  age: 23,
+  age: 24,
   github: "",
   linkedin: "",
   aboutMe: [

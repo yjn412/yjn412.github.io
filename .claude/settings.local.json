@@ -44,7 +44,28 @@
       "Bash(/c/Users/Administrator/AppData/Local/Microsoft/WinGet/Links/gh.exe --version)",
       "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" auth login)",
       "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" repo create yjn412.github.io --public --push --source=. --remote=origin)",
-      "Bash(git push *)"
+      "Bash(git push *)",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" auth setup-git)",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" auth setup-git --hostname github.com)",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" auth status)",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" repo view yjn412/yjn412.github.io --json defaultBranchRef,name,url)",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" ssh-key add ~/.ssh/id_ed25519.pub --title \"Windows PC\")",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" auth refresh -h github.com -s admin:public_key)",
+      "Bash(git remote *)",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" api repos/yjn412/yjn412.github.io/pages -X POST -F \"build_type=workflow\")",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" api repos/yjn412/yjn412.github.io/pages)",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" api repos/yjn412/yjn412.github.io/pages -X PUT -F \"build_type=workflow\")",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" run list --repo yjn412/yjn412.github.io --workflow deploy.yml)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} | Time: %{time_total}s\" https://yjn412.github.io)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} | Time: %{time_total}s\" http://yjn412.github.io)",
+      "Bash(nslookup yjn412.github.io)",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" api repos/yjn412/yjn412.github.io/deployments --jq '.[0]')",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} | Time: %{time_total}s | Size: %{size_download}B\" https://yjn412.github.io)",
+      "Bash(\"C:/Program Files/GitHub CLI/gh.exe\" api repos/yjn412/yjn412.github.io/deployments/4957765798/statuses)",
+      "Bash(curl -v https://yjn412.github.io)",
+      "Bash(curl -v http://yjn412.github.io)",
+      "Bash(npx netlify-cli *)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} | Time: %{time_total}s\" https://warm-sorbet-37ef30.netlify.app)"
     ]
   }
 }
